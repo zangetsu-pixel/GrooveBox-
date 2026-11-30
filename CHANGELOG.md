@@ -176,3 +176,12 @@ Navigation is now Home, Library, Player, Sound, Settings.
 - [ ] **Silent-song recovery:** if effects are on and the song is silent or frozen for about 6 seconds, the app switches effects off and reloads itself, so you are never left in silence.
 - [ ] Sound page status shows the audio engine sample rate when effects are on.
 - [ ] Settings, About says "Version 3.13".
+
+## Update 3.14 (equalizer and effects are now separate)
+- [ ] **Two separate switches on the Sound page:** the Equalizer switch at the top, and the Effects switch in its own Effects section. Effects are off by default. Settings, Audio has matching rows.
+- [ ] **Equalizer only** now runs just the bars, knobs, presets, presence, loudness, anti-mud, sibilance tamer, a safety limiter and the live visualizer. None of the effect parts are even created while Effects is off.
+- [ ] **Effects** (reverb, spatial audio, crossfeed, tube warmth, deep bass, karaoke, mono, balance, compressor, ambient sound) start only when you switch Effects on, and can be switched off again without restarting.
+- [ ] **Separate tests:** Test audio engine on the Sound page now reports the Equalizer and the Effects on their own lines, and names the exact part that fails (filters, limiter, reverb, spatial, warmth, crossfeed, balance, compressor, channel mixing).
+- [ ] **Isolated recovery:** if effects make the sound drop out, only Effects is switched off and the equalizer keeps playing. If the equalizer itself drops out, it is switched off and playback stays basic.
+- [ ] Deep bass, Virtualizer and Reverb knobs moved into the Effects section. Balance moved to Tone effects. Keep pitch moved to Playback.
+- [ ] Settings, About says "Version 3.14".
