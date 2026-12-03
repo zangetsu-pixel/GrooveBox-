@@ -185,3 +185,36 @@ Navigation is now Home, Library, Player, Sound, Settings.
 - [ ] **Isolated recovery:** if effects make the sound drop out, only Effects is switched off and the equalizer keeps playing. If the equalizer itself drops out, it is switched off and playback stays basic.
 - [ ] Deep bass, Virtualizer and Reverb knobs moved into the Effects section. Balance moved to Tone effects. Keep pitch moved to Playback.
 - [ ] Settings, About says "Version 3.14".
+
+## Update 3.15 (the big one: effects redesign, genre-aware EQ, ambience, covers, navigation)
+**Effects redesigned.** Effects are now a rack of independent modules: Stereo field (width, spatial, karaoke, mono), Tube warmth, Crossfeed, Deep bass, Reverb, Compressor and Balance. Each is built only when you switch it on and plugged in one after another. The old heavy parts (HRTF spatial processor, oversampled shapers that always ran) are gone.
+- [ ] Turn the equalizer on, then Effects, then try each effect one at a time. Spatial audio and Reverb are the most likely to misbehave on a phone.
+- [ ] If an effect does not work on your phone, only that effect is turned off (Settings, Sound, Equalizer and effects lists them, with a button to allow them again). The equalizer and the rest keep playing.
+- [ ] Test audio engine now names the exact effect that fails.
+
+**Song screen and covers**
+- [ ] The line under the song name shows the artist only. Settings, Customize, Player and layout has a switch to show the album too.
+- [ ] Full-resolution covers: the app now reads the whole embedded picture (up to 24 MB), prefers the front cover, and draws it on a 1024 px canvas. Lists use sharp 480 px copies so scrolling stays smooth. Settings, Library can read full-size covers while scanning.
+- [ ] Artists and Album artists (new chip) have round covers with clean monograms. Open one and tap Edit cover to use your own photo, an album cover or a color style.
+- [ ] Genres are grouped by the first genre (DnB, Drum and Bass and Liquid Funk become Drum and Bass) with generated artwork for each family. DnB shows a speaker with breakbeat bars. You can edit a genre cover too.
+
+**Lyrics**
+- [ ] Section tags like [Chorus], [Intro] and [Verse 2: Guest] now appear as small headings. Info tags such as [ar:] and [offset:] stay hidden.
+- [ ] Lyrics background: album art (blurred), a looping video like Spotify, or a music video synced to the song. Tap the video icon on the lyrics screen, or use Settings, Lyrics, Background. Dimming and blur sliders included.
+
+**Equalizer**
+- [ ] 323 presets across 50 genres, each in six flavors (Balanced, Warm, Bright, Punchy, Vocal, Deep bass). Browse 323 on the Sound page opens a searchable list with categories, favorites and a curve preview.
+- [ ] Auto EQ (on by default while the equalizer is on) reads each song's genre tag and picks the matching preset. With no genre, it measures the tempo and guesses a likely genre. Choose your flavor under Auto EQ. Tags for album artist and BPM are read now too.
+
+**Ambience (new page)**
+- [ ] 18 ten-second seamless loops generated on your phone: Drizzle, Rain, Heavy rain, Rain on window, Rain on roof, Thunderstorm, Distant thunder, Wind, Ocean waves, Forest night, Crickets, Stream, Campfire, Fan hum, Vinyl crackle, Pink, Brown and White noise. Mix them with separate volumes, or use quick mixes (Rainy night, Cozy cabin, Beach and more). They work without any effects engine.
+
+**Wallpapers**
+- [ ] Rain on window is back at the top of Live wallpapers. 11 new subtle, realistic scenes: Misty mountains, Rainy city bokeh, Campfire, Moonlit sea, Drifting clouds, Foggy forest, Desert dusk, Lava lamp, Film grain, Lake sunrise, Starry sky. New Dimming slider.
+
+**Navigation and settings**
+- [ ] The bottom bar now works like Musicolet: Home, Albums, Artists, Folders, Playlists. Tap the mini player to open the Player. Search and a More menu (Songs, Genres, Queue, Bookmarks, Equalizer, Ambience, Settings) sit in the top bar.
+- [ ] Settings, Customize, Navigation and icons: choose up to 5 tabs and their order, or pick a layout (Musicolet, Spotify, Audiophile, Minimal). Icon weight slider and a card shape setting (Sharp, Rounded, Soft).
+- [ ] Settings are reorganized. Customize holds Theme and color, Wallpapers and atmosphere, Fonts and text, Player and layout, Navigation and icons. Then Sound (Audio quality, Equalizer and effects), Playback, Lyrics, Library, Ambience, Backup and about.
+- [ ] Times New Roman added to the fonts. 30 new custom icons.
+- [ ] Settings, About says "Version 3.15".
