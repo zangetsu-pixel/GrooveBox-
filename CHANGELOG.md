@@ -218,3 +218,24 @@ Navigation is now Home, Library, Player, Sound, Settings.
 - [ ] Settings are reorganized. Customize holds Theme and color, Wallpapers and atmosphere, Fonts and text, Player and layout, Navigation and icons. Then Sound (Audio quality, Equalizer and effects), Playback, Lyrics, Library, Ambience, Backup and about.
 - [ ] Times New Roman added to the fonts. 30 new custom icons.
 - [ ] Settings, About says "Version 3.15".
+
+## Update 3.16 (fixes, Spotify-style artists, queue page, 1,500+ presets, editing tools)
+**Fixes**
+- [ ] **Rain on window works on every phone.** The standard version no longer needs WebGL (drops with trails over a bokeh street). The old WebGL one is now Rain on window HD and falls back to the standard one if your phone cannot run it.
+- [ ] **Effects:** turning any effect on now starts the equalizer engine and Effects by itself (before, the toggles did nothing unless both master switches were on first). The quick test no longer blocks effects, it waits for the sound to arrive instead of checking too early, and effects that were wrongly switched off are cleared once on update. A status line under Effects says what is running. Test audio engine reports everything.
+- [ ] **Embedded lyrics:** the tag reader now handles ID3v2.2, tag unsynchronisation, UTF-16 text, lyrics stored in TXXX frames, APEv2 tags, Ogg/Opus, and M4A files whose tags sit at the end of the file (iTunes style `©lyr`). It also picks the synced version when a file has several.
+- [ ] Fixed a hidden layout bug that would have pushed the player out of its container.
+
+**New and improved**
+- [ ] **Queue has its own page** (in the bottom bar). Now playing card, drag handles to reorder, an animated bars marker on the current song, Shuffle, Save as playlist, Clear, search, sleep timer.
+- [ ] **Artist pages like Spotify:** hero photo, Follow, Shuffle and Play, Popular (their most played songs with play counts), Albums, all songs. Artist rows show their top song. Home has Your artists. Tap the artist name on the player to open them.
+- [ ] **Your stats** page (top songs, artists and genres, plays, hours). Open it from Home or the top-right menu.
+- [ ] **1,547 presets:** 256 genre families including many Trap, Hip-Hop and R&B styles (Atlanta Trap, Drill, Phonk, Neo-Soul, Alternative R&B, Quiet Storm, New Jack Swing and more), each in six flavors. Every genre has a picture, and the browser shows them as a grid with a flavor sheet. Auto EQ picks the specific family from the genre tag.
+- [ ] **Ambience loops are now 30 seconds**, made by a background worker so the app never freezes, with slow variation (gusts, swells, three thunder rolls).
+- [ ] **84 fonts** (weights, condensed, serif, mono, handwriting and more) and you can add your own font files, which now stay saved.
+- [ ] **Follow the song colors:** new Pastel theme and a Song colors accent that fade softly from song to song.
+- [ ] **Player with more depth:** blurred cover backdrop, color glow, a cover that breathes and moves with the beat, chips for genre, year, BPM, album and quality, the current lyric line, and Up next.
+- [ ] **Smarter animations:** page transitions, list entrances, a sliding mini player, and an Animations setting (Full, Reduced, Off). The phone's back button now goes back through pages and closes menus instead of leaving the app. Scroll position is remembered.
+- [ ] **Edit music:** open a song's menu for Edit tags and cover (title, artist, album artist, album, genre, year, track, BPM, lyrics, cover). Edits are kept in the app, and for MP3s you can export a new copy with the tags written in. Trim and save a clip lets you pick start and end on the waveform, add fades, and save a WAV.
+- [ ] **Audio experience:** Adapt Sound hearing test builds an equalizer curve for your ears. New UHQ upscaler and Smart volume effects. One-tap Sound scenes (Concert hall, Studio, Club, Headphone 3D, Tube radio, Night mode, Clarity, Karaoke).
+- [ ] Playlists have covers and can be renamed. Settings, Customize has the Animations setting. Settings, About says "Version 3.16".
