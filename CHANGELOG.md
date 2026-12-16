@@ -239,3 +239,21 @@ Navigation is now Home, Library, Player, Sound, Settings.
 - [ ] **Edit music:** open a song's menu for Edit tags and cover (title, artist, album artist, album, genre, year, track, BPM, lyrics, cover). Edits are kept in the app, and for MP3s you can export a new copy with the tags written in. Trim and save a clip lets you pick start and end on the waveform, add fades, and save a WAV.
 - [ ] **Audio experience:** Adapt Sound hearing test builds an equalizer curve for your ears. New UHQ upscaler and Smart volume effects. One-tap Sound scenes (Concert hall, Studio, Club, Headphone 3D, Tube radio, Night mode, Clarity, Karaoke).
 - [ ] Playlists have covers and can be renamed. Settings, Customize has the Animations setting. Settings, About says "Version 3.16".
+
+## Update 3.17 (leave artist pages, fuller sound, translucent bars, six tabs, landscape, more settings)
+**Fixes**
+- [ ] **You can leave artist pages.** The Back arrow (and the phone's back button) now returns to where you came from. Artist to album to Back to Back works too. The same fix covers Stats, Search and Adapt Sound.
+- [ ] **Rain on window HD now starts.** The wallpaper canvas could never switch to WebGL after another wallpaper had used it, so HD reported a weak phone. Every wallpaper now gets a fresh canvas. HD has a Light, Balanced and Sharp quality choice for weaker phones, and the tile says so when WebGL really is missing.
+
+**Sound**
+- [ ] **Bass no longer pulls the highs down.** Bass now has its own protection channel, so a big bass boost is controlled without turning the whole song down. In a test tone with a +22 dB bass boost, the 4 kHz high note dropped 4.3 dB before and now stays within 0.6 dB. Auto headroom takes half as much volume as before.
+- [ ] **Bass presence** knob (new, on by default at a gentle setting) adds soft overtones of the low notes so bass is easy to hear on phone speakers and small headphones. This is the fix for hollow, thin sound. In the same test it adds about 3.8 dB at 60 Hz.
+- [ ] **Auto EQ strength** (Settings, Sound, Equalizer and effects) defaults to 70 percent with a little body added around 250 to 800 Hz, so genre presets no longer scoop the middle. Slide to 100 for the full preset.
+- [ ] A Sound guide on the Sound page explains each control in plain words. Settings, Accessibility has Protect my ears (a softer peak limit).
+
+**Look and feel**
+- [ ] The top bar, mini player and bottom bar are translucent with blur, and content scrolls under them.
+- [ ] The bottom bar holds up to six tabs (new Everything layout), with a soft highlight under the active tab.
+- [ ] **Landscape works properly:** the bottom bar becomes a side rail, the player becomes cover on the left and controls on the right, lists and grids use more columns.
+- [ ] **More settings and sub-sections:** Customize now has Home screen (turn sections off), Accessibility and comfort (high contrast, large touch targets, ear protection, motion), plus Mini player and Lists options under Player and layout. Playback has Previous restarts the song first. Backup and about has Clear listening history and Reset all settings.
+- [ ] Settings, About says "Version 3.17".
